@@ -1,1 +1,6 @@
 Conceber paginas web dinamicas
+
+git status - demonstra o estado do projecto (ficheiros ou alterações a adiconar)
+git add . -> adiciona todos os ficheiros
+git commit -m "MENSAGEM" ->> comenta todos os ficheiros adicionados ou modificados
+git push ||origen|| -> origen é a origem do reportório||
